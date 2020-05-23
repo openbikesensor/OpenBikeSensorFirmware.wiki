@@ -31,7 +31,7 @@ cd esptool/
 
 The ESP32 has **4MB** flash memory!
 
-## Flash with esptool (Ubuntu)
+## Flash binary with esptool (Ubuntu)
 
 * Install esptool:
 * Download the newest [release](https://github.com/Friends-of-OpenBikeSensor/OpenBikeSensorFirmware/releases).
