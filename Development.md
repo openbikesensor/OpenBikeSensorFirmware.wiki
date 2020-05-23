@@ -1,5 +1,19 @@
 # Development
 
+## Create a new configuration
+
+* `config.h`
+    * Add config variable to Config-Struct
+* `config.ino`
+    * Add new variable to `loadConfiguration`
+    * Add new variable to `saveConfiguration`
+    * Add new variable to `printConfiguration`
+* `configServer.h`
+    * Add new variable to HTML template
+* `configServer.ino`
+    * Add new variable to the corresponding handler function, to save it
+* Use the new config variable in the code
+
 ## Flash with esptool (Ubuntu)
 
 * Install esptool:
