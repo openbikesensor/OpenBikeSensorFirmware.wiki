@@ -14,13 +14,26 @@
     * Add new variable to the corresponding handler function, to save it
 * Use the new config variable in the code
 
+## Install esptool
+
+```bash
+git clone git@github.com:espressif/esptool.git
+cd esptool/
+```
+
+## Detect maximum flash size with esptool (Ubuntu)
+
+```bash
+./esptool.py --port /dev/ttyUSB0 flash_id | grep "flash size"
+```
+
+> Detected flash size: 4MB
+
+The ESP32 has **4MB** flash memory!
+
 ## Flash with esptool (Ubuntu)
 
 * Install esptool:
-  ```bash
-  git clone git@github.com:espressif/esptool.git
-  cd esptool/
-  ```
 * Download the newest [release](https://github.com/Friends-of-OpenBikeSensor/OpenBikeSensorFirmware/releases).
 * Connect a microUSB cable directly to the ESP32 (the USB-C port at the case is only for charging the battery)
 * Detect the correct port:
