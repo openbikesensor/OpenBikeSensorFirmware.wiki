@@ -34,8 +34,9 @@ To avoid pixel-based adressing, a simple grid was introduced:
 ---------------------------------
 ```
 
-* A text is only updated, when it changes, thus calling the function with the same text again and again does not update the display!
-* A text is updated as follows: When the text differs, the privious text is written in BLACK, thus the text is erased. Afterwards, the new text is written in white. Finally the diplay is updated.
+* A text is only updated, when it changes, thus 
+    * calling the function with the same text again and again does not update the display!
+    * calling the function with a new text, the privious text is written in BLACK at the same position, thus the text is erased. Afterwards, the new text is written in white. Finally the diplay is updated.
 * There are two functions on the Display class:
     * `showTextOnGrid(int16_t x, int16_t y, String text)`
         * Puts a text on (x,y) in font size 10
