@@ -50,3 +50,9 @@ The ESP32 has **4MB** flash memory!
     --after hard_reset write_flash \
     0x10000 ~/Download/OpenBikeSensorFirmware.ino.esp32.bin
   ```
+
+Hint: 
+
+> At a 0x10000 (64KB) offset in the flash is the app labelled “factory”. The bootloader will run this app by default.
+
+See: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/partition-tables.html
