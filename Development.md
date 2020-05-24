@@ -11,6 +11,7 @@
 * `configServer.h`
     * Add new variable to HTML template
 * `configServer.ino`
+    * Add new variable to the corresponding handler function, to visualize it
     * Add new variable to the corresponding handler function, to save it
 * Use the new config variable in the code
 
